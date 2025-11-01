@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MedTurn — Suporte</title>
+  <meta name="description" content="Página oficial de suporte do MedTurn. Ajuda, FAQ, Política de Privacidade, Termos de Uso e contato." />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #11151c;
+      --muted: #98a2b3;
+      --text: #e8eef6;
+      --brand: #06b6d4; /* ciano */
+      --brand-2: #67e8f9;
+      --accent: #f59e0b; /* âmbar para destaques */
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica Neue,Arial,"Apple Color Emoji","Segoe UI Emoji";color:var(--text);background:radial-gradient(1200px 800px at 80% -10%, #0c2430 0%, var(--bg) 45%), var(--bg)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;font-weight:800;color:#0a0a0a}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{color:var(--muted)}
+    nav a.active, nav a:hover{color:var(--text)}
+    .hero{padding:40px 0 20px}
+    .hero h1{margin:0 0 8px;font-size:clamp(28px,6vw,42px);letter-spacing:-0.02em}
+    .hero p{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin:24px 0}
+    @media (min-width:860px){.grid{grid-template-columns:1.2fr 0.8fr}}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.04),rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.07);border-radius:var(--radius);padding:20px}
+    .card h2{margin:0 0 8px;font-size:20px}
+    .card h3{margin:18px 0 6px;font-size:16px;color:var(--brand-2)}
+    .muted{color:var(--muted)}
+    .badge{display:inline-block;padding:4px 8px;border-radius:999px;background:rgba(6,182,212,0.15);color:var(--brand-2);border:1px solid rgba(6,182,212,0.35);font-size:12px;letter-spacing:.02em}
+    .cta-bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.1);background:#121826;color:var(--text);font-weight:600}
+    .btn:hover{filter:brightness(1.05)}
+    .btn.primary{background:linear-gradient(180deg,rgba(6,182,212,0.2),rgba(6,182,212,0.05));border-color:rgba(6,182,212,0.5)}
+    .list{margin:8px 0 0;padding:0 0 0 18px}
+    .list li{margin:8px 0}
+    footer{margin:40px 0 10px;color:var(--muted);font-size:14px}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent);margin:24px 0}
+    .kbd{border:1px solid rgba(255,255,255,0.18);border-bottom-width:2px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,0.04);font-size:12px}
+    .small{font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MT</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">MedTurn</div>
+          <div class="muted small">Escalas de plantão simples e profissionais</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#suporte" class="active">Suporte</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#termos">Termos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Central de Suporte</h1>
+      <p>Bem-vindo ao suporte do MedTurn — módulo de gestão de plantões e escalas (6h/12h, diurno/noturno) com organização e clareza.</p>
+      <div class="cta-bar">
+        <a class="btn primary" href="#faq">Ver perguntas frequentes</a>
+        <a class="btn" href="#contato">Falar com o suporte</a>
+      </div>
+    </section>
+
+    <div class="grid" id="suporte">
+      <article class="card">
+        <h2>Como podemos ajudar?</h2>
+        <p>O MedTurn foi criado para simplificar a criação, edição e publicação de escalas de plantão. Se algo não estiver claro ou você encontrou um problema, estamos aqui para ajudar.</p>
+        <h3>Começando</h3>
+        <ul class="list">
+          <li>Defina os <strong>templates de turno</strong> (6h/12h; dia/noite) conforme sua instituição.</li>
+          <li>Crie a <strong>escala do período</strong> e adicione profissionais com funções/roles.</li>
+          <li>Publique e compartilhe a escala pelo iOS (arquivos/PDF/envio).</li>
+        </ul>
+        <h3>Recursos úteis</h3>
+        <ul class="list">
+          <li>Visualização mensal/semanal das escalas, com filtros por profissional.</li>
+          <li>Cadastro de <strong>hospitais/unidades</strong> e indicação do local.</li>
+          <li>Exportação de <strong>PDF</strong> padronizado para circulação.</li>
+          <li>Presets de horários e <strong>papéis</strong> (ex.: anestesista, coordenador).</li>
+        </ul>
+        <p class="muted small">Última atualização: 31 out 2025</p>
+      </article>
+
+      <aside class="card" id="contato">
+        <h2>Contato do Suporte</h2>
+        <p>Fale com a gente para dúvidas, feedbacks ou relatos de bugs.</p>
+        <ul class="list">
+          <li>E-mail: <a href="mailto:johabermedrado@hotmail.com">johabermedrado@hotmail.com</a></li>
+        </ul>
+        <p class="muted small">Tempo de resposta estimado: 1–2 dias úteis.</p>
+        <div class="divider"></div>
+        <h3>Informações úteis ao reportar</h3>
+        <ul class="list">
+          <li>Modelo do iPhone e versão do iOS</li>
+          <li>Versão do app (ex.: <span class="kbd">1.0.0 (10)</span>)</li>
+          <li>Passo a passo para reproduzir o problema</li>
+          <li>Capturas de tela quando possível</li>
+        </ul>
+      </aside>
+    </div>
+
+    <article class="card" id="faq">
+      <h2>FAQ — Perguntas Frequentes</h2>
+      <h3>O MedTurn funciona sem internet?</h3>
+      <p>Sim. O app é <strong>local‑first</strong>: os dados ficam no dispositivo. Internet é necessária apenas para enviar relatórios/arquivos ou atualizar o app pela App Store.</p>
+
+      <h3>Posso criar modelos de turno?</h3>
+      <p>Sim. Você pode definir templates de 6h/12h e turnos diurno/noturno, além de salvar presets.</p>
+
+      <h3>Há integração com web/admin?</h3>
+      <p>Opcional. Caso você utilize um painel web, somente os dados enviados por você serão transmitidos. O uso do app no iPhone não envia dados por padrão.</p>
+
+      <h3>Como exportar a escala?</h3>
+      <p>Abra o período, toque em <strong>Exportar PDF</strong> e compartilhe usando o iOS.</p>
+
+      <h3>Posso filtrar por profissional ou unidade?</h3>
+      <p>Sim. Use os filtros de visualização para segmentar por pessoa, função ou hospital.</p>
+    </article>
+
+    <article class="card" id="privacidade">
+      <h2>Política de Privacidade</h2>
+      <p>Levamos a privacidade a sério. Esta política explica como tratamos informações no MedTurn.</p>
+      <h3>Coleta e uso de dados</h3>
+      <ul class="list">
+        <li><strong>Dados operacionais</strong> (escalas, nomes, horários) são armazenados <strong>localmente</strong> no dispositivo do usuário.</li>
+        <li><strong>Localização</strong>: não é exigida por padrão. Se ativada por recursos específicos (p. ex., identificar unidade), será usada apenas durante o uso.</li>
+        <li><strong>Diagnósticos técnicos</strong> (crashes/métricas anônimas da Apple) podem ser coletados pelo iOS se você optar por compartilhar com desenvolvedores.</li>
+      </ul>
+      <h3>Compartilhamento</h3>
+      <p>Não vendemos nem compartilhamos dados pessoais com terceiros. O envio de PDFs/arquivos ocorre apenas por ação do usuário via serviços de sua escolha.</p>
+      <h3>Retenção e segurança</h3>
+      <p>Os dados permanecem no dispositivo até que sejam apagados. Recomendamos senha/biometria do iOS e backup criptografado quando aplicável.</p>
+      <h3>Seus direitos</h3>
+      <p>Você pode editar ou excluir escalas a qualquer momento pelo próprio app. Para dúvidas sobre privacidade, contate: <a href="mailto:johabermedrado@hotmail.com">johabermedrado@hotmail.com</a>.</p>
+    </article>
+
+    <article class="card" id="termos">
+      <h2>Termos de Uso</h2>
+      <p>Ao utilizar o MedTurn, você concorda com os termos abaixo.</p>
+      <h3>Escopo</h3>
+      <p>O aplicativo auxilia na organização e documentação de escalas. A responsabilidade pela acurácia e publicação é do usuário/gestor.</p>
+      <h3>Responsabilidades</h3>
+      <ul class="list">
+        <li>O usuário é responsável pela veracidade das informações inseridas e pela circulação de documentos exportados.</li>
+        <li>O desenvolvedor não se responsabiliza por usos fora das recomendações do aplicativo.</li>
+      </ul>
+      <h3>Licença e propriedade</h3>
+      <p>O app é licenciado, não vendido. Marca, logotipo e código são propriedade do desenvolvedor.</p>
+      <h3>Suporte</h3>
+      <p>Oferecemos suporte por e-mail dentro de prazos razoáveis, conforme capacidade do time.</p>
+    </article>
+
+    <footer>
+      <div class="divider"></div>
+      <div>© <span id="year"></span> MedTurn — Central de Suporte · <span class="badge">v1.0</span></div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // scroll spy simples
+    const links = document.querySelectorAll('nav a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const opt = { rootMargin: '-60% 0px -40% 0px', threshold: [0, 1] };
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting) {
+          links.forEach(l=>l.classList.remove('active'));
+          const id = '#' + e.target.id;
+          const active = [...links].find(l=>l.getAttribute('href')===id);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, opt);
+    sections.forEach(s=>obs.observe(s));
+  </script>
+</body>
+</html>
